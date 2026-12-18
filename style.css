@@ -65,7 +65,7 @@ button { font: inherit; }
 }
 .sec-title { font-size: 20px; }
 .divider { width: 220px; height: 12px; }
-.ganesha { width: 54px; height: 64px; }
+.ganesha { width: 64px; height: 70px; }
 .ph-note { font-style: italic; color: #7b6a4f; font-size: 16px; }
 [data-placeholder] { border: 1px dashed var(--gold-d); border-radius: 6px; padding: 14px 18px; background: rgba(232,168,42,.07); }
 .ic { width: 18px; height: 18px; }
@@ -96,11 +96,8 @@ button { font: inherit; }
 .cover-date { font-size: 15px; letter-spacing: .1em; font-variant: small-caps; text-transform: none; }
 .cover-btn { margin-top: 8px; animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(139,26,31,.12); } }
-.monogram { position: relative; width: 130px; height: 120px; color: var(--brown); font-family: 'Pinyon Script', cursive; }
-.monogram::before { content: ""; position: absolute; right: 2px; top: 0; width: 112px; height: 112px; border: 1.5px solid var(--brown); border-radius: 50%; border-left-color: transparent; border-bottom-color: transparent; transform: rotate(18deg); }
-.monogram::after { content: ""; position: absolute; left: 10px; bottom: 6px; width: 54px; height: 10px; border-bottom: 3px solid #4e8a2e; border-radius: 0 0 60% 40%; transform: rotate(35deg) skewX(-30deg); }
-.monogram span { position: absolute; line-height: 1; }
-.m-s { font-size: 64px; left: 6px; top: 8px; } .m-a { font-size: 44px; left: 46px; top: 34px; opacity: .85; } .m-g { font-size: 70px; right: 6px; bottom: 0; }
+.monogram { width: 150px; height: 140px; overflow: visible; }
+.mg-l { font-family: 'Pinyon Script', cursive; fill: #6b3a14; }
 
 /* ---------- Corners (banana leaves, lamps, lotus) ---------- */
 .corner { position: absolute; z-index: 0 !important; pointer-events: none; display: flex; }
@@ -277,7 +274,7 @@ button { font: inherit; }
 @keyframes glow { from { filter: drop-shadow(0 0 1px rgba(246,163,26,.2)); } to { filter: drop-shadow(0 0 7px rgba(246,163,26,.9)); } }
 
 /* names shimmer */
-.names, .cover-names { background: linear-gradient(100deg, var(--maroon) 40%, #d9922a 50%, var(--maroon) 60%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: shine 6s linear infinite; }
+.names, .cover-names { padding: .1em .3em .2em; margin-left: -.3em; margin-right: -.3em; background: linear-gradient(100deg, var(--maroon) 40%, #d9922a 50%, var(--maroon) 60%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: shine 6s linear infinite; }
 .names i { -webkit-text-fill-color: var(--gold-d); }
 @keyframes shine { from { background-position: 150% 0; } to { background-position: -50% 0; } }
 
