@@ -215,3 +215,15 @@ button { font: inherit; }
 .corner .lamp { width: 28px; height: 70px; }
 .hero { padding-top: 60px; }
 .om { margin-top: 30px; }
+
+/* ---------- Warm festive tint so photos blend with the theme ---------- */
+.arch img, .print img { filter: sepia(.28) saturate(1.08) contrast(1.04) brightness(1.02) hue-rotate(-6deg); }
+.arch::after, .print button::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(106,16,21,.32) 100%),
+    linear-gradient(180deg, rgba(232,168,42,.14), rgba(139,26,31,.12));
+  mix-blend-mode: multiply;
+}
+.print.front img { filter: sepia(.12) saturate(1.05); }
+.print.front button::after { opacity: .4; }

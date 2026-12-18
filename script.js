@@ -12,16 +12,16 @@
         start: "2027-01-31T10:30:00+05:30",
         end:   "2027-01-31T11:00:00+05:30",
         location: "White Castle Auditorium, Mathottam, Kannanchery, Kozhikode",
-        mapUrl: "",                    // TODO: Google Maps link
-        qrImage: ""                    // TODO: e.g. "assets/qr-wedding.png"
+        mapUrl: "https://maps.app.goo.gl/DMTRaFQ3nEFSrEyM7",
+        qrImage: "assets/qr-wedding.svg"
       },
       reception: {
         title: "Wedding Reception of Sangeeth & Gayathri",
         start: "2027-02-01T16:00:00+05:30",
         end:   "2027-02-01T21:00:00+05:30",
         location: "CR Auditorium, Eachur, Kannur",
-        mapUrl: "",                    // TODO: Google Maps link
-        qrImage: ""                    // TODO: e.g. "assets/qr-reception.png"
+        mapUrl: "https://maps.app.goo.gl/UNAiCFH9PA7x2gGU8",
+        qrImage: "assets/qr-reception.svg"
       }
     },
     countdownTo: "wedding"             // which event the countdown targets
