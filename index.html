@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="locked">
+  <canvas id="petals" aria-hidden="true"></canvas>
 
   <!-- ===== Shared decorative symbols ===== -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -203,25 +204,25 @@
         <a class="btn solid" data-map href="#" target="_blank" rel="noopener">Directions</a>
         <button class="btn" type="button" data-ics>Add to Calendar</button>
       </div>
-      <!-- PLACEHOLDER: travel, parking, stay, dress code — fill in when known -->
-      <div class="goodtoknow" data-placeholder>
-        <p class="caps sm">Good to know</p>
-        <p class="ph-note">Travel, parking &amp; stay details — coming soon</p>
-      </div>
     </div></section>
 
     <!-- 5 · GALLERY -->
     <section class="page" id="gallery" aria-labelledby="gal-title"><div class="card paper gallery">
       <h2 class="caps sec-title" id="gal-title">Gallery</h2>
       <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
-      <div class="prints">
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-1.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 1</span></button></figure>
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-2.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 2</span></button></figure>
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-3.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 3</span></button></figure>
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-4.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 4</span></button></figure>
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-5.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 5</span></button></figure>
-        <figure class="print"><button type="button" aria-label="Bring this photo forward"><img src="photos/gallery-6.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 6</span></button></figure>
+      <div class="carousel">
+      <div class="prints" id="prints">
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-1.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 1</span></button></figure>
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-2.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 2</span></button></figure>
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-3.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 3</span></button></figure>
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-4.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 4</span></button></figure>
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-5.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 5</span></button></figure>
+        <figure class="print"><button type="button" aria-label="Gallery photo"><img src="photos/gallery-6.jpg" alt="Sangeeth and Gayathri" loading="lazy" onerror="this.remove()"><span class="ph-label">Photo 6</span></button></figure>
       </div>
+      <button class="car-btn prev" type="button" aria-label="Previous photo">&#8249;</button>
+      <button class="car-btn next" type="button" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
     </div></section>
 
 
