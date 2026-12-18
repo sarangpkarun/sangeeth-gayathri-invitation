@@ -29,37 +29,20 @@
 
   var root = document.documentElement;
   root.classList.add("js");
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var cover = document.getElementById("cover");
 
-  /* ---------- Reveal on scroll ---------- */
-  var io = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 }) : null;
-  function startReveals() {
-    document.querySelectorAll(".reveal").forEach(function (el) { io ? io.observe(el) : el.classList.add("in"); });
-  }
-
   /* ---------- Opening cover ---------- */
-  function finishOpen() {
-    document.body.classList.remove("locked");
+  function openInvite() {
     cover.classList.add("gone");
-    startReveals();
+    document.body.classList.remove("locked");
+    window.scrollTo(0, 0);
   }
   if (/[?&]open\b/.test(location.search) || location.hash.length > 1) {
-    cover.classList.add("gone");
-    document.body.classList.remove("locked");
+    openInvite();
     var t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-    if (t) { root.style.scrollBehavior = "auto"; t.scrollIntoView(); root.style.scrollBehavior = ""; }
-    startReveals();
+    if (t) t.scrollIntoView();
   }
-  document.getElementById("openBtn").addEventListener("click", function () {
-    cover.classList.add("open");
-    window.scrollTo(0, 0);
-    setTimeout(finishOpen, reduceMotion ? 50 : 900);
-  });
+  document.getElementById("openBtn").addEventListener("click", openInvite);
 
   /* ---------- Gallery: tap a print to bring it forward ---------- */
   document.querySelectorAll(".prints .print button").forEach(function (btn) {
